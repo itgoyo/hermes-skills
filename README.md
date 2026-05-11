@@ -218,8 +218,9 @@ Covers all major Chinese and global platforms:
 ### 🏠 Smart Home (1)
 `openhue` — Control Philips Hue lights via OpenHue
 
-### 🌐 Social Media (2)
+### 🌐 Social Media (3)
 `xitter` — X/Twitter CLI client
+`hermes-tweet` — Hermes Agent X/Twitter plugin for tweet search, replies, trends, and approval-gated actions
 `binance-square` — Scrape Binance Square trending topics
 
 ### 🎯 Specialized (45)
