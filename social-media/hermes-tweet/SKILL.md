@@ -156,5 +156,5 @@ that mention AI agents, Hermes Agent, and X/Twitter automation.
 ## Links
 
 - Repo: https://github.com/Xquik-dev/hermes-tweet
-- Guide: https://docs.xquik.com/guides/hermes-tweet
+- Repository guide: https://github.com/Xquik-dev/hermes-tweet#readme
 - Package: https://pypi.org/project/hermes-tweet/
